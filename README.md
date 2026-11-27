@@ -19,3 +19,5 @@ Vous pouvez éditer les tableaux et marégrammes sur votre imprimante
 Demandez éventuellement d'autres ports.
 
 Merci de faire part de vos remarques afin d'améliorer encore l'application.
+
+Voir http://christian-guine.fr  bouton Marées
